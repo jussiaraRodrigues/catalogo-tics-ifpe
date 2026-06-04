@@ -1,37 +1,286 @@
-/*
- * App Global CSS
- * ----------------------------------------------------------------------------
- * Put style rules here that you want to apply globally. These styles are for
- * the entire app and not just one component. Additionally, this file can be
- * used as an entry point to import other CSS/Sass files to be included in the
- * output CSS.
- * For more information on global stylesheets, visit the documentation:
- * https://ionicframework.com/docs/layout/global-stylesheets
- */
+/* ==========================================================================
+   1. CONFIGURAÇÃO GLOBAL E TIPOGRAFIA (ARIAL / SANS-SERIF)
+   ========================================================================== */
+:root {
+  --ion-font-family: 'Arial', 'Helvetica', sans-serif !important;
+}
 
-/* Core CSS required for Ionic components to work properly */
-@import "@ionic/angular/css/core.css";
+body, html, ion-content, ion-button, ion-title, ion-label, h2, h3, p {
+  font-family: 'Arial', 'Helvetica', sans-serif !important;
+}
 
-/* Basic CSS for apps built with Ionic */
-@import "@ionic/angular/css/normalize.css";
-@import "@ionic/angular/css/structure.css";
-@import "@ionic/angular/css/typography.css";
-@import "@ionic/angular/css/display.css";
+.font-bold {
+  font-weight: bold !important;
+}
 
-/* Optional CSS utils that can be commented out */
-@import "@ionic/angular/css/padding.css";
-@import "@ionic/angular/css/float-elements.css";
-@import "@ionic/angular/css/text-alignment.css";
-@import "@ionic/angular/css/text-transformation.css";
-@import "@ionic/angular/css/flex-utils.css";
+/* ÍCONES DO MENU LATERAL MENORES */
+ion-menu ion-icon {
+  font-size: 1.15rem !important; 
+  margin-right: 8px;
+}
 
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
+/* ==========================================================================
+   2. CABEÇALHO FLUTUANTE (MENU SUPERIOR)
+   ========================================================================== */
+.floating-header {
+  background: transparent;
+  position: absolute;
+  z-index: 999;
+  width: 100%;
+}
 
-/* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import "@ionic/angular/css/palettes/dark.system.css";
+.floating-toolbar {
+  margin: 12px;
+  width: calc(100% - 24px);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  --background: #006633 !important; /* Verde oficial IFPE */
+  --color: #ffffff !important; 
+}
+
+.centered-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  color: #ffffff !important;
+}
+
+ion-menu-button {
+  --color: #ffffff !important;
+}
+
+.ifpe-logo-right {
+  height: 32px;
+  width: auto;
+  background-color: white;
+  padding: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+/* Espaçamento do Corpo devido ao Header Absoluto */
+.body-centered-content {
+  --padding-top: 95px;
+}
+
+/* ==========================================================================
+   3. BARRA DE PESQUISA (VERDE CLARINHO)
+   ========================================================================== */
+.custom-green-searchbar {
+  --background: #e8f5e9 !important; 
+  --color: #004d40; 
+  --placeholder-color: #2e7d32;
+  --icon-color: #2e7d32;
+  --border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* ==========================================================================
+   4. CARD DE BOAS-VINDAS / CRÉDITOS
+   ========================================================================== */
+.welcome-card {
+  margin: 20px auto;
+  max-width: 700px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.text-body p {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   5. CARDS DE FERRAMENTAS DO CATÁLOGO
+   ========================================================================== */
+.app-tool-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0 8px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+}
+
+.card-header-flex {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  gap: 14px;
+  text-align: left;
+}
+
+.app-logo-box {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+  border-radius: 12px;
+  border: 1px solid #e2e2e2;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.app-titles-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-card-title-green {
+  color: #006633 !important; 
+  font-size: 1.2rem !important;
+  font-weight: bold !important;
+  margin: 0 0 2px 0;
+}
+
+.app-card-subtitle {
+  color: #757575;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.app-card-body {
+  padding: 0 16px 14px 16px;
+  flex-grow: 1;
+  text-align: left;
+}
+
+.app-description-text {
+  color: #4a4a4a;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 0 0 14px 0;
+}
+
+.custom-chip-price {
+  --background: #e8f5e9;
+  --color: #1b5e20;
+  font-weight: bold;
+  margin: 0;
+  font-size: 0.75rem;
+}
+
+.custom-chip-tag {
+  --background: #f1f3f4;
+  --color: #3c4043;
+  margin: 0;
+  font-size: 0.75rem;
+  cursor: pointer;
+  
+  &:hover {
+    --background: #e8eaed;
+  }
+}
+
+/* ==========================================================================
+   6. RODAPÉ DO CARD (MATRIZ REPARADA 2X2 - EXPANSÃO TOTAL)
+   ========================================================================== */
+.app-card-footer {
+  background: transparent;
+  padding: 0 12px 12px 12px;
+
+  ion-grid {
+    width: 95% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  ion-row {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important; 
+  }
+
+  ion-col {
+    padding: 4px !important; /* Espaçamento cirúrgico entre os botões */
+  }
+}
+
+/* BOTÃO ATIVO (VERDE CONQUISTA) */
+.app-btn-green {
+  --background: #006633 !important; 
+  --color: #ffffff !important;
+  --border-radius: 8px;
+  font-weight: bold;
+  margin: 0;
+  height: 34px !important; 
+  font-size: 0.78rem !important;
+  
+  /* IMPEDE O TEXTO DE FICAR TODO EM MAIÚSCULO E EVITA CORTES */
+  text-transform: none !important; 
+  --padding-start: 4px !important;
+  --padding-end: 4px !important;
+
+  ion-icon {
+    font-size: 0.9rem !important; 
+    margin-right: 3px !important;
+  }
+}
+
+/* BOTÃO INATIVO (CINZA FOSCO) */
+.app-btn-gray {
+  --background: #f4f5f5 !important; 
+  --color: #bababa !important;
+  --border-radius: 8px;
+  font-weight: normal;
+  margin: 0;
+  height: 34px !important;
+  font-size: 0.78rem !important;
+  
+  /* IMPEDE O TEXTO DE FICAR TODO EM MAIÚSCULO E EVITA CORTES */
+  text-transform: none !important; 
+  --padding-start: 4px !important;
+  --padding-end: 4px !important;
+  opacity: 0.9;
+
+  ion-icon {
+    font-size: 0.9rem !important;
+    margin-right: 3px !important;
+    color: #bababa !important;
+  }
+}
+
+/* ==========================================================================
+   7. MENSAGEM DE BUSCA COMPACTA E VAZIA
+   ========================================================================== */
+.no-results-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px; 
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.no-results-icon {
+  font-size: 3.5rem !important; 
+  color: #a0a0a0;
+  margin-bottom: 16px;
+}
+
+.no-results-text {
+  color: #666666;
+  font-size: 1.1rem;
+  margin: 0;
+  max-width: 400px; 
+  line-height: 1.4;
+}

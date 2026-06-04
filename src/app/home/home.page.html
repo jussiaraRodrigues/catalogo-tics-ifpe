@@ -1,20 +1,187 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
-
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
+<ion-menu contentId="main-content" type="overlay">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menu do Catálogo</ion-title>
     </ion-toolbar>
   </ion-header>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <ion-content>
+    <ion-item-group>
+      <ion-item-divider color="light"><ion-label>Abordagens Gerais</ion-label></ion-item-divider>
+      <ion-item button (click)="filtrarPorCategoria('Gestão de Tempo')"><ion-icon name="time-outline" slot="start"></ion-icon> Gestão de Tempo</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Produtividade do Professor')"><ion-icon name="briefcase-outline" slot="start"></ion-icon> Produtividade</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Ambientes Virtuais')"><ion-icon name="business-outline" slot="start"></ion-icon> Ambientes Virtuais</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Criação de Jogos')"><ion-icon name="game-controller-outline" slot="start"></ion-icon> Criação de Jogos</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Apresentações Interativas')"><ion-icon name="easel-outline" slot="start"></ion-icon> Apresentações Interativas</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Gravação de Vídeo e Áudio')"><ion-icon name="videocam-outline" slot="start"></ion-icon> Vídeo e Áudio</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Lousas Digitais')"><ion-icon name="create-outline" slot="start"></ion-icon> Lousas Digitais</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Videoconferência')"><ion-icon name="people-outline" slot="start"></ion-icon> Videoconferência</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Mapas Mentais e Murais')"><ion-icon name="git-branch-outline" slot="start"></ion-icon> Mapas Mentais e Murais</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Tecnologias Assistivas')"><ion-icon name="accessibility-outline" slot="start"></ion-icon> Tecnologias Assistivas</ion-item>
+    </ion-item-group>
+
+    <ion-item-group>
+      <ion-item-divider color="light"><ion-label>Matérias Específicas</ion-label></ion-item-divider>
+      <ion-item button (click)="filtrarPorCategoria('Matemática e Raciocínio Lógico')"><ion-icon name="calculator-outline" slot="start"></ion-icon> Matemática</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Linguagens')"><ion-icon name="book-outline" slot="start"></ion-icon> Linguagens</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Ciências da Natureza e Tecnologia')"><ion-icon name="flask-outline" slot="start"></ion-icon> Ciências e Tec.</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Ciências Humanas, Artes e Cultura')"><ion-icon name="earth-outline" slot="start"></ion-icon> Humanas e Artes</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Educação Infantil e Alfabetização')"><ion-icon name="happy-outline" slot="start"></ion-icon> Ed. Infantil</ion-item>
+      <ion-item button (click)="filtrarPorCategoria('Pesquisa Acadêmica')"><ion-icon name="school-outline" slot="start"></ion-icon> Pesquisa Acadêmica</ion-item>
+    </ion-item-group>
+
+    <ion-item-group>
+      <ion-item-divider color="light"><ion-label>Sobre</ion-label></ion-item-divider>
+      <ion-item button color="secondary" (click)="irParaHome()">
+        <ion-icon name="information-circle-outline" slot="start"></ion-icon>
+        Quem fez o projeto?
+      </ion-item>
+    </ion-item-group>
+  </ion-content>
+</ion-menu>
+
+<ion-header class="ion-no-border floating-header">
+  <ion-toolbar class="floating-toolbar">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    
+    <ion-title class="centered-title" (click)="irParaHome()">CATÁLOGO TIC's</ion-title>
+    
+    <ion-buttons slot="end">
+      <img src="assets/logo-ifpe.png" alt="IFPE" class="ifpe-logo-right" (click)="irParaHome()" />
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content id="main-content" class="ion-padding body-centered-content">
+  
+  <div class="search-container">
+    <ion-searchbar 
+      class="custom-green-searchbar"
+      placeholder="Procure termos como 'Gratuito', 'Quiz', 'Libras'..." 
+      (ionInput)="filtrarPorTexto($event)">
+    </ion-searchbar>
   </div>
+
+  <ion-card class="welcome-card" *ngIf="mostrarBoasVindas">
+    <ion-card-header>
+      <div class="ion-text-center">
+        <ion-icon name="heart-circle" size="large" color="danger"></ion-icon>
+        <ion-card-title class="ion-margin-top font-bold">Sinta-se em casa, professor!</ion-card-title>
+        <ion-card-subtitle>Este site foi feito exclusivamente para você.</ion-card-subtitle>
+      </div>
+    </ion-card-header>
+
+    <ion-card-content class="ion-text-center text-body">
+      <p>
+        Para encontrar a solução perfeita para sua aula, <strong>abra o menu lateral</strong> 
+        no topo esquerdo ou utilize a <strong>barra de pesquisa acima</strong> para listar as opções.
+      </p>
+      <hr class="divider" />
+      <p class="credits-text">
+        Este projeto foi executado com muito orgulho por discentes do <strong>IFPE Campus Afogados da Ingazeira</strong>, 
+        sob a coordenação dos professores <strong>Anthonio</strong> e <strong>Diego</strong>.
+      </p>
+      <ion-button fill="clear" color="primary" href="mailto:projetocatalogoifpe@gmail.com" class="ion-margin-top">
+        <ion-icon name="mail-outline" slot="start"></ion-icon>
+        Mande seu feedback para o nosso Gmail
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <div class="results-container" *ngIf="!mostrarBoasVindas">
+    
+    <ion-item lines="none" color="light" class="ion-margin-vertical" style="border-radius: 8px;">
+      <ion-label>
+        <h2 style="font-weight: bold; color: #006633; font-size: 1.2rem;">{{ categoriaAtual }}</h2>
+        <p style="font-size: 0.9rem;">{{ ferramentasFiltradas.length }} ferramentas encontradas</p>
+      </ion-label>
+      <ion-button slot="end" fill="clear" color="dark" (click)="irParaHome()">Limpar</ion-button>
+    </ion-item>
+
+    <div class="no-results-box" *ngIf="ferramentasFiltradas.length === 0">
+      <ion-icon name="search-outline" class="no-results-icon"></ion-icon>
+      <p class="no-results-text">Nenhuma ferramenta corresponde a essa busca ou categoria.</p>
+    </div>
+
+    <ion-grid class="ion-no-padding" *ngIf="ferramentasFiltradas.length > 0">
+      <ion-row>
+        <ion-col size="12" size-md="6" size-lg="4" *ngFor="let app of ferramentasFiltradas" class="ion-padding-vertical">
+          <ion-card class="app-tool-card">
+            
+            <div class="card-header-flex">
+              <div class="app-logo-box">
+                <img [src]="app.logo && app.logo !== '...' ? app.logo : 'assets/logo-ifpe.png'" alt="Logo App" />
+              </div>
+              <div class="app-titles-box">
+                <h3 class="app-card-title-green">{{ app.nome }}</h3>
+                <p class="app-card-subtitle">{{ app.categoria }}</p>
+              </div>
+            </div>
+
+            <ion-card-content class="app-card-body">
+              <p class="app-description-text">{{ app.descricao }}</p>
+              
+              <div class="tags-wrapper" style="display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 6px;">
+                <ion-chip class="custom-chip-price" (click)="filtrarPorTag(app.valor)">
+                  <ion-label>{{ app.valor }}</ion-label>
+                </ion-chip>
+                <ion-chip class="custom-chip-tag" *ngFor="let tag of app.tags" (click)="filtrarPorTag(tag)">
+                  <ion-label>{{ tag }}</ion-label>
+                </ion-chip>
+              </div>
+            </ion-card-content>
+
+            <ion-footer class="ion-no-border app-card-footer">
+              <ion-grid class="ion-no-padding">
+                <ion-row>
+                  
+                  <ion-col size="6">
+                    <ion-button expand="block" size="small"
+                      [className]="(app.links?.site && app.links.site !== '...') ? 'app-btn-green' : 'app-btn-gray'"
+                      [disabled]="!app.links?.site || app.links.site === '...'"
+                      [href]="app.links?.site" target="_blank">
+                      <ion-icon name="globe-outline" slot="start"></ion-icon> Site
+                    </ion-button>
+                  </ion-col>
+
+                  <ion-col size="6">
+                    <ion-button expand="block" size="small"
+                      [className]="(app.links?.microsoft && app.links.microsoft !== '...') ? 'app-btn-green' : 'app-btn-gray'"
+                      [disabled]="!app.links?.microsoft || app.links.microsoft === '...'"
+                      [href]="app.links?.microsoft" target="_blank">
+                      <ion-icon name="logo-windows" slot="start"></ion-icon> Windows
+                    </ion-button>
+                  </ion-col>
+
+                  <ion-col size="6">
+                    <ion-button expand="block" size="small"
+                      [className]="(app.links?.playstore && app.links.playstore !== '...') ? 'app-btn-green' : 'app-btn-gray'"
+                      [disabled]="!app.links?.playstore || app.links.playstore === '...'"
+                      [href]="app.links?.playstore" target="_blank">
+                      <ion-icon name="logo-google-playstore" slot="start"></ion-icon> Android
+                    </ion-button>
+                  </ion-col>
+
+                  <ion-col size="6">
+                    <ion-button expand="block" size="small"
+                      [className]="(app.links?.appstore && app.links.appstore !== '...') ? 'app-btn-green' : 'app-btn-gray'"
+                      [disabled]="!app.links?.appstore || app.links.appstore === '...'"
+                      [href]="app.links?.appstore" target="_blank">
+                      <ion-icon name="logo-apple" slot="start"></ion-icon> iOS
+                    </ion-button>
+                  </ion-col>
+
+                </ion-row>
+              </ion-grid>
+            </ion-footer>
+
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+  </div>
+
 </ion-content>

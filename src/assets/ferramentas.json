@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "nome": "Clockify",
+    "categoria": "Gestão de Tempo",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de rastreamento de tempo e planilhas de horas que permite monitorar a produtividade e gerenciar a duração de tarefas.",
+    "logo": "https://s3.amazonaws.com//beta-img.b2bstack.net/uploads/production/product/product_image/15029/thumb_Clockify20200312-24-xpcx7d",
+    "tags": ["Planejador de tarefas", "Controle de desempenho"],
+    "links": {
+      "site": "https://clockify.me/pt/",
+      "playstore": "https://play.google.com/store/apps/details?id=me.clockify.android",
+      "appstore": "https://apps.apple.com/br/app/clockify-rastreador-de-tempo/id1304431926",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 2,
+    "nome": "Forest",
+    "categoria": "Gestão de Tempo",
+    "valor": "Contém partes Pagas",
+    "descricao": "Aplicativo de produtividade que utiliza elementos de gamificação para incentivar o foco e reduzir a distração com o smartphone.",
+    "logo": "https://trees.org/wp-content/uploads/2025/01/forest-logomark_treesforthefuture.jpg",
+    "tags": ["Planejador de tarefas", "Controle de desempenho", "Gamificação"],
+    "links": {
+      "site": "https://www.forestapp.cc/",
+      "playstore": "https://play.google.com/store/apps/details?id=cc.forestapp",
+      "appstore": "https://apps.apple.com/br/app/forest-mantenha-o-foco/id866450515",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 3,
+    "nome": "Habitica",
+    "categoria": "Gestão de Tempo",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de gerenciamento de tarefas e hábitos que transforma a rotina diária em um jogo de RPG para engajar a conclusão de metas.",
+    "logo": "https://dashboard.snapcraft.io/site_media/appmedia/2017/04/256x256.png",
+    "tags": ["Planejador de tarefas", "Gamificação"],
+    "links": {
+      "site": "https://habitica.com/static/home",
+      "playstore": "https://play.google.com/store/apps/details?id=com.habitrpg.android.habitica",
+      "appstore": "https://apps.apple.com/br/app/habitica-gamified-taskmanager/id994882113",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 4,
+    "nome": "Pomosfocus",
+    "categoria": "Gestão de Tempo",
+    "valor": "Gratuito",
+    "descricao": "Temporizador digital baseado na Técnica Pomodoro para auxiliar no gerenciamento do tempo, foco sustentado e intervalos de descanso.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/pomofocus/pomofocus-icon-filled-256.png?v=1714775514091",
+    "tags": ["Planejador de tarefas", "Controle de desempenho"],
+    "links": {
+      "site": "https://pomofocus.io/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.micrasol.pomofocus&hl=pt_BR",
+      "appstore": "https://apps.apple.com/br/app/pomofocus-focus-timer/id6467185071",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 5,
+    "nome": "Todoist",
+    "categoria": "Gestão de Tempo",
+    "valor": "Contém partes Pagas",
+    "descricao": "Uma das ferramentas de gerenciamento de listas de tarefas mais populares, ideal para organizar metas pessoais e profissionais com prazos.",
+    "logo": "https://img.icons8.com/color/1200/todoist.jpg",
+    "tags": ["Planejador de tarefas"],
+    "links": {
+      "site": "https://www.todoist.com/pt-BR",
+      "playstore": "https://play.google.com/store/apps/details?id=com.todoist&hl=pt_BR",
+      "appstore": "https://apps.apple.com/br/app/todoist-agenda-e-planner/id572688855",
+      "microsoft": "https://apps.microsoft.com/detail/9mwf2dws5z9n?hl=pt-BR&gl=BR"
+    }
+  },
+  {
+    "id": 6,
+    "nome": "ClickUp",
+    "categoria": "Produtividade do Professor",
+    "valor": "Gratuito",
+    "descricao": "Hub de produtividade para gestão de projetos que integra o planejamento de tarefas, documentos, metas e fluxos de trabalho em um só lugar.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBlCAeZTtCKu3AgBfAodstpMeroo905pj5og&s",
+    "tags": ["Planejador de tarefas", "Anotações", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://clickup.com/pt-br",
+      "playstore": "https://play.google.com/store/apps/details?id=co.mangotechnologies.clickup&hl=pt_BR",
+      "appstore": "https://apps.apple.com/us/app/clickup-tasks-chat-docs-ai/id1535098836",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 7,
+    "nome": "Evernote",
+    "categoria": "Produtividade do Professor",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de anotações e organização pessoal estruturada para capturar ideias, digitalizar notas e gerenciar projetos em nuvem.",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Evernote.svg/1280px-Evernote.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "tags": ["Anotações", "Planejador de tarefas", "Resumos"],
+    "links": {
+      "site": "https://evernote.com/pt-br",
+      "playstore": "https://play.google.com/store/apps/details?id=com.evernote",
+      "appstore": "https://apps.apple.com/br/app/evernote-notes-organizer/id281796108",
+      "microsoft": "https://apps.microsoft.com/detail/9wzdncrfj3mb?hl=pt-BR&gl=BR"
+    }
+  },
+  {
+    "id": 8,
+    "nome": "Google Workspace",
+    "categoria": "Produtividade do Professor",
+    "valor": "Gratuito",
+    "descricao": "Suíte integrada de aplicativos de produtividade e colaboração em nuvem do Google, incluindo Documentos, Planilhas e Drive.",
+    "logo": "https://gmedia.do/wp-content/uploads/Google-Workspace.png",
+    "tags": ["Criação de Conteúdo", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://workspace.google.com/intl/pt-BR/lp/business/?utm_source=google&utm_medium=cpc&utm_campaign=1710048-Workspace-DR-LATAM-BR-pt-Google-BKWS-EXA-LUAC0011904&utm_content=c-Hybrid+%7C+BKWS+-+EXA+%7C+Txt-Google+Workspace-346911454270&utm_term=google%20workspace&gclsrc=aw.ds&gad_source=1&gad_campaignid=11272821556&gclid=Cj0KCQiAiebIBhDmARIsAE8PGNKR2HGeYnRC2o3X0rZzp3wenK-jwSEDwfHKQBc0MOn_9-icOYsSo5IaAod4EALw_wcB",
+      "playstore": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.docs",
+      "appstore": "https://apps.apple.com/br/app/documentos-google/id842842640",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 9,
+    "nome": "LibreOffice",
+    "categoria": "Produtividade do Professor",
+    "valor": "Gratuito",
+    "descricao": "Suíte de escritório de código aberto que permite criar e editar textos, planilhas e apresentações livre de custos de licenciamento.",
+    "logo": "https://osl.ugr.es/wp-content/uploads/2022/06/libreoffice-logo.webp",
+    "tags": ["Criação de Conteúdo"],
+    "links": {
+      "site": "https://pt-br.libreoffice.org/baixe-ja/libreoffice-novo/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 10,
+    "nome": "Trello",
+    "categoria": "Produtividade do Professor",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta visual de gerenciamento de projetos baseada no método Kanban, que utiliza quadros, listas e cartões para organizar fluxos de trabalho.",
+    "logo": "https://w7.pngwing.com/pngs/19/732/png-transparent-trello-plain-logo-icon-thumbnail.png",
+    "tags": ["Planejador de tarefas", "Anotações"],
+    "links": {
+      "site": "https://trello.com/pt-BR",
+      "playstore": "https://play.google.com/store/apps/details?id=com.trello&hl=pt_BR",
+      "appstore": "https://apps.apple.com/br/app/trello/id461504587",
+      "microsoft": "https://apps.microsoft.com/detail/9nblggh4xxvw?hl=pt-BR&gl=BR"
+    }
+  },
+  {
+    "id": 11,
+    "nome": "Canvas LMS",
+    "categoria": "Ambientes Virtuais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Sistema de gestão de aprendizagem robusto utilizado por instituições para criar salas de aula virtuais e gerenciar cursos.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHP85kH7BW0Hrqqb8FPSh4JLbF8EpnozkLAA&s",
+    "tags": ["Aula", "Controle de desempenho", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://www.instructure.com/pt-br/canvas",
+      "playstore": "https://play.google.com/store/apps/details?id=com.instructure.candroid",
+      "appstore": "https://apps.apple.com/br/app/canvas-student/id480883488",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 12,
+    "nome": "ClassDojo",
+    "categoria": "Ambientes Virtuais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de comunicação escolar utilizada para conectar professores, estudantes e famílias através de compartilhamento de fotos e avisos.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTBJCSaC-W6Uvd5cvcLnFrDRbBQ8v5XIdBNg&s",
+    "tags": ["Gamificação", "Controle de desempenho", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://www.classdojo.com/pt-br/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.classdojo.android",
+      "appstore": "https://apps.apple.com/br/app/classdojo/id552651544",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 13,
+    "nome": "Google Classroom",
+    "categoria": "Ambientes Virtuais",
+    "valor": "Gratuito",
+    "descricao": "Serviço web gratuito para escolas que simplifica a criação, distribuição e avaliação de tarefas em um ambiente virtual intuitivo.",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Google_Classroom_Logo.svg/3840px-Google_Classroom_Logo.svg.png",
+    "tags": ["Aula", "Exercícios", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://classroom.google.com",
+      "playstore": "https://play.google.com/store/apps/details?id=com.google.android.apps.classroom",
+      "appstore": "https://apps.apple.com/br/app/google-classroom/id924620788",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 14,
+    "nome": "Moodle",
+    "categoria": "Ambientes Virtuais",
+    "valor": "Gratuito",
+    "descricao": "Plataforma de aprendizagem de código aberto, amplamente customizável, voltada para a criação de cursos online e ambientes virtuais.",
+    "logo": "https://img.icons8.com/win10/1200/moodle.jpg",
+    "tags": ["Aula", "Exercícios", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://moodle.org/?lang=pt_br",
+      "playstore": "https://play.google.com/store/apps/details?id=com.moodle.moodlemobile",
+      "appstore": "https://apps.apple.com/br/app/moodle/id633359593",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 15,
+    "nome": "Remind",
+    "categoria": "Ambientes Virtuais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de comunicação escolar privada que permite o envio de mensagens e atualizações rápidas para estudantes e pais.",
+    "logo": "https://filecabinet9.eschoolview.com/1A07038E-65CE-41DD-B059-FF07CF19B737/95d2145b-c900-4d44-bd2d-ec5bb0c1ec92.png",
+    "tags": ["Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://www.remind.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.remind101",
+      "appstore": "https://apps.apple.com/br/app/remind-school-communication/id521055063",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 16,
+    "nome": "Blooket",
+    "categoria": "Criação de Jogos",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de jogos baseada em questionários interativos que combina ação e aprendizado para dinamizar as aulas.",
+    "logo": "https://static.wikia.nocookie.net/98217e06-a25a-4c38-abbd-c5189e86906b",
+    "tags": ["Quiz", "Gamificação", "Exercícios"],
+    "links": {
+      "site": "https://www.blooket.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 17,
+    "nome": "Kahoot!",
+    "categoria": "Criação de Jogos",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta de aprendizagem baseada em jogos usada para criar testes de múltipla escolha administrados em tempo real na sala de aula.",
+    "logo": "https://crystalpng.com/wp-content/uploads/2023/05/Kahoot-Logo-png.png",
+    "tags": ["Quiz", "Gamificação", "Exercícios"],
+    "links": {
+      "site": "https://kahoot.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=no.mobitroll.kahoot.android",
+      "appstore": "https://apps.apple.com/br/app/kahoot-play-create-quizzes/id1131203560",
+      "microsoft": "https://apps.microsoft.com/detail/9n30fsp2188t"
+    }
+  },
+  {
+    "id": 18,
+    "nome": "Quizlet",
+    "categoria": "Criação de Jogos",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de estudos que utiliza cartões de memória (flashcards) e jogos digitais para fixar conceitos e vocabulário.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnrcqgf-8IKdY6g7tx5QD9YyHCSo109VWtTA&s",
+    "tags": ["Exercícios", "Quiz", "Gamificação"],
+    "links": {
+      "site": "https://quizlet.com/pt-br",
+      "playstore": "https://play.google.com/store/apps/details?id=com.quizlet.quizletandroid",
+      "appstore": "https://apps.apple.com/br/app/quizlet-aprender-com-flashcards/id546473125",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 19,
+    "nome": "Wayground",
+    "categoria": "Criação de Jogos",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma voltada ao desenvolvimento de narrativas ramificadas, cenários interativos e jogos textuais estruturados.",
+    "logo": "https://www.softex.lt/image/cache/catalog/0_Wayground/Wayground_new_00-1000x1000.jpg",
+    "tags": ["Criação de Conteúdo", "Gamificação"],
+    "links": {
+      "site": "https://wayground.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 20,
+    "nome": "Wordwall",
+    "categoria": "Criação de Jogos",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta versátil para criação de atividades personalizadas como palavras cruzadas, jogos de correspondência e roletas.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRha6NqKWezT9StEgIfiqVUAK0NdLwjbxd4A&s",
+    "tags": ["Quiz", "Exercícios", "Gamificação"],
+    "links": {
+      "site": "https://wordwall.net/pt",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 21,
+    "nome": "Canva",
+    "categoria": "Apresentações Interativas",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de design gráfico que possibilita criar apresentações visuais sofisticadas, infográficos e recursos interativos facilmente.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVW5GNziDzDEl4Hnd5gki6tLpqpXscOnIDGQ&s",
+    "tags": ["Criação de Conteúdo"],
+    "links": {
+      "site": "https://www.canva.com/pt_br/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.canva.editor",
+      "appstore": "https://apps.apple.com/br/app/canva-design-foto-e-v%C3%ADdeo/id897446215",
+      "microsoft": "https://apps.microsoft.com/detail/9n0dx8650xwp"
+    }
+  },
+  {
+    "id": 22,
+    "nome": "Formative",
+    "categoria": "Apresentações Interativas",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de avaliação contínua e apresentações com respostas em tempo real, permitindo aos professores acompanhar o progresso dos alunos instantaneamente.",
+    "logo": "https://hundred.org/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK09xQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--cdaaeb9adbae8578d136cf0c65fd0a0672189d8d/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hKeVpYTnBlbVZmZEc5ZlptbDBXd2RwQW1BRGFRSmdBdz09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--f0f1d3fb562f52d94ea3771f8b8d82189053f5f7/formalogo.jpeg",
+    "tags": ["Quiz", "Controle de desempenho", "Exercícios"],
+    "links": {
+      "site": "https://www.formative.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 23,
+    "nome": "Genially",
+    "categoria": "Apresentações Interativas",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta online de criação de conteúdos visuais interativos e animados, infográficos dinâmicos e apresentações de gamificação.",
+    "logo": "https://images.seeklogo.com/logo-png/38/1/genially-logo-png_seeklogo-385840.png",
+    "tags": ["Criação de Conteúdo", "Gamificação"],
+    "links": {
+      "site": "https://genial.ly/pt-br/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 24,
+    "nome": "H5P",
+    "categoria": "Apresentações Interativas",
+    "valor": "Gratuito",
+    "descricao": "Estrutura de colaboração de conteúdo em código aberto para criar apresentações HTML5 enriquecidas, vídeos e testes interativos.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO8Fnas_DxQhxavE1AeLHMgmdrBssyiF2zDA&s",
+    "tags": ["Criação de Conteúdo", "Quiz", "Exercícios"],
+    "links": {
+      "site": "https://h5p.org/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 25,
+    "nome": "Hypersay",
+    "categoria": "Apresentações Interativas",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta de apresentação em tempo real que transforma slides estáticos em experiências engajadoras com enquetes e perguntas ao vivo.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/hypersay/hypersay-icon-filled-256.png",
+    "tags": ["Quiz", "Aula"],
+    "links": {
+      "site": "https://hypersay.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 26,
+    "nome": "BandLab",
+    "categoria": "Gravação de Vídeo e Áudio",
+    "valor": "Gratuito",
+    "descricao": "Estúdio de criação musical baseado em nuvem e rede social que permite criar, gravar e editar áudios e músicas de forma colaborativa.",
+    "logo": "https://img.icons8.com/color/1200/bandlab.jpg",
+    "tags": ["Criação de Conteúdo", "Podcasts educacionais"],
+    "links": {
+      "site": "https://www.bandlab.com/?lang=pt",
+      "playstore": "https://play.google.com/store/apps/details?id=com.bandlab.bandlab",
+      "appstore": "https://apps.apple.com/br/app/bandlab-m%C3%BAsica-e-est%C3%BAdio-daw/id1044439075",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 27,
+    "nome": "Edpuzzle",
+    "categoria": "Gravação de Vídeo e Áudio",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma educacional que permite transformar qualquer vídeo em uma lição interativa adicionando notas, áudio e questões integradas.",
+    "logo": "https://play-lh.googleusercontent.com/5Rj-a22YLZlvNu4ANjq0BfVhzib9_p6ZmGZwUFxmeuFE0f4J8lownUr9yTbzTrryhss",
+    "tags": ["Videoaulas", "Quiz", "Anotações"],
+    "links": {
+      "site": "https://edpuzzle.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.edpuzzle.student",
+      "appstore": "https://apps.apple.com/br/app/edpuzzle/id919532517",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 28,
+    "nome": "Loom",
+    "categoria": "Gravação de Vídeo e Áudio",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta de mensagens em vídeo rápida e intuitiva que grava sua tela, câmera e microfone simultaneamente.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIttMhzG-HuMVhAQzMrCFQxBz6m06xKaI1oA&s",
+    "tags": ["Criação de Conteúdo", "Videoaulas"],
+    "links": {
+      "site": "https://www.loom.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.loom.android",
+      "appstore": "https://apps.apple.com/br/app/loom-screen-cam-recorder/id1474480829",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 29,
+    "nome": "OBS Studio",
+    "categoria": "Gravação de Vídeo e Áudio",
+    "valor": "Gratuito",
+    "descricao": "Software de código aberto robusto para gravação de tela, edição em tempo real e transmissão ao vivo (streaming).",
+    "logo": "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/video-games/obs-studio-uf988qj3h6s4pogd796j8.png/obs-studio-v04pu8ksuqcecv9lzkz7rb.png?_a=DATAiZAAZAA0",
+    "tags": ["Criação de Conteúdo", "Videoaulas"],
+    "links": {
+      "site": "https://obsproject.com/pt-br",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 30,
+    "nome": "Screencast-O-Matic",
+    "categoria": "Gravação de Vídeo e Áudio",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta simples de captura de tela e editor de vídeo para criar lições interativas e tutoriais passo a passo (atualmente ScreenPal).",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6l8JSJAos58D7_-eLO-cLklBDsAbKGVuMRQ&s",
+    "tags": ["Criação de Conteúdo", "Videoaulas"],
+    "links": {
+      "site": "https://screenpal.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.screencastomatic.app",
+      "appstore": "https://apps.apple.com/br/app/screenpal-screen-recorder/id1542157835",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 31,
+    "nome": "Annotate",
+    "categoria": "Lousas Digitais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Lousa digital focada em anotações colaborativas, PDFs dinâmicos e engajamento móvel de estudantes.",
+    "logo": "https://annotate.net/resources/siteimages/logo1.png",
+    "tags": ["Anotações", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://annotate.net/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 32,
+    "nome": "Explain Everything",
+    "categoria": "Lousas Digitais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Aplicativo de quadro branco interativo que permite desenhar, gravar apresentações e animar conteúdos didáticos.",
+    "logo": "https://explaineverything.com/wp-content/uploads/2018/02/icon_sean.jpg",
+    "tags": ["Criação de Conteúdo", "Aula", "Videoaulas"],
+    "links": {
+      "site": "https://explaineverything.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.explaineverything.interactivewhiteboard",
+      "appstore": "https://apps.apple.com/br/app/explain-everything-whiteboard/id1023164475",
+      "microsoft": "https://apps.microsoft.com/detail/9nblggh4vdmg"
+    }
+  },
+  {
+    "id": 33,
+    "nome": "Microsoft Whiteboard",
+    "categoria": "Lousas Digitais",
+    "valor": "Gratuito",
+    "descricao": "Tela digital aberta infinita que une pessoas, ideias e conteúdo de forma integrada e colaborativa.",
+    "logo": "https://img.icons8.com/fluent/1200/whiteboard.jpg",
+    "tags": ["Anotações", "Criação de Conteúdo"],
+    "links": {
+      "site": "https://www.microsoft.com/pt-br/microsoft-365/microsoft-whiteboard/digital-whiteboard-app",
+      "playstore": "https://play.google.com/store/apps/details?id=com.microsoft.whiteboard",
+      "appstore": "https://apps.apple.com/br/app/microsoft-whiteboard/id1352495056",
+      "microsoft": "https://apps.microsoft.com/detail/9mspc6mp8fm4"
+    }
+  },
+  {
+    "id": 34,
+    "nome": "Miro",
+    "categoria": "Lousas Digitais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de lousa virtual colaborativa projetada para brainstorming de equipes, mapeamento mental e fluxos ágeis.",
+    "logo": "https://cdn.worldvectorlogo.com/logos/miro-2.svg",
+    "tags": ["Mapas Mentais", "Anotações", "Criação de Conteúdo"],
+    "links": {
+      "site": "https://miro.com/pt/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.miro.apps.android",
+      "appstore": "https://apps.apple.com/br/app/miro-quadro-branco-online/id1180074773",
+      "microsoft": "https://apps.microsoft.com/detail/9n9kf1whn72m"
+    }
+  },
+  {
+    "id": 35,
+    "nome": "OneNote",
+    "categoria": "Lousas Digitais",
+    "valor": "Gratuito",
+    "descricao": "Bloco de notas digital avançado da Microsoft que funciona como quadro branco e organizador de conteúdo com suporte a escrita livre.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSirRZyO24mWravtjhSedQUuJ8cRD9EqeZyqQ&s",
+    "tags": ["Anotações", "Planejador de tarefas", "Resumos"],
+    "links": {
+      "site": "https://www.onenote.com/?omkt=pt-BR",
+      "playstore": "https://play.google.com/store/apps/details?id=com.microsoft.office.onenote",
+      "appstore": "https://apps.apple.com/br/app/microsoft-onenote/id784801705",
+      "microsoft": "https://apps.microsoft.com/detail/9wzdncrfhvjl"
+    }
+  },
+  {
+    "id": 36,
+    "nome": "BigBlueButton",
+    "categoria": "Videoconferência",
+    "valor": "Gratuito",
+    "descricao": "Sistema de webconferência em código aberto projetado especificamente para o ensino online e salas de aula virtuais.",
+    "logo": "https://bbbplugin.com/wp-content/uploads/2022/05/BigBlueButton_icon.svg",
+    "tags": ["Videoconferência", "Aula"],
+    "links": {
+      "site": "https://bigbluebutton.org/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 37,
+    "nome": "Google Meet",
+    "categoria": "Videoconferência",
+    "valor": "Gratuito",
+    "descricao": "Serviço de comunicação por vídeo desenvolvido pelo Google, ideal para reuniões e aulas online estáveis e integradas ao ecossistema.",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Google_Meet_icon_%282020%29.svg/960px-Google_Meet_icon_%282020%29.svg.png",
+    "tags": ["Videoconferência", "Aula"],
+    "links": {
+      "site": "https://meet.google.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.google.android.apps.meetings",
+      "appstore": "https://apps.apple.com/br/app/google-meet/id1013231476",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 38,
+    "nome": "Jitsi Meet",
+    "categoria": "Videoconferência",
+    "valor": "Gratuito",
+    "descricao": "Aplicativo de videoconferência totalmente criptografado e de código aberto, sem necessidade de criação de conta obrigatória.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3tss8df3sFfNPzdhpVKBaJEKe4y_dPur0WQ&s",
+    "tags": ["Videoconferência"],
+    "links": {
+      "site": "https://meet.jit.si/",
+      "playstore": "https://play.google.com/store/apps/details?id=org.jitsi.meet",
+      "appstore": "https://apps.apple.com/br/app/jitsi-meet/id1165103905",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 39,
+    "nome": "Microsoft Teams",
+    "categoria": "Videoconferência",
+    "valor": "Gratuito",
+    "descricao": "Hub de trabalho em equipe que reúne chats, chamadas de vídeo, armazenamento de arquivos e integração de aplicativos no Office 365.",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Microsoft_Office_Teams_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Teams_%282025%E2%80%93present%29.svg.png",
+    "tags": ["Videoconferência", "Compartilhamento de arquivos", "Planejador de tarefas"],
+    "links": {
+      "site": "https://www.microsoft.com/pt-br/microsoft-teams/group-chat-software",
+      "playstore": "https://play.google.com/store/apps/details?id=com.microsoft.teams",
+      "appstore": "https://apps.apple.com/br/app/microsoft-teams/id1113153706",
+      "microsoft": "https://apps.microsoft.com/detail/99wl08lz5n0p"
+    }
+  },
+  {
+    "id": 40,
+    "nome": "Zoom",
+    "categoria": "Videoconferência",
+    "valor": "Contém partes Pagas",
+    "descricao": "Uma das maiores plataformas líderes em comunicações de vídeo modernas, oferecendo salas de conferência e webinar de alta fidelidade.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMkhqbHQaA7q4GFb4OePqkz5rTpldxGqmFjQ&s",
+    "tags": ["Videoconferência", "Aula"],
+    "links": {
+      "site": "https://zoom.us/pt",
+      "playstore": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
+      "appstore": "https://apps.apple.com/br/app/zoom-workplace/id546505307",
+      "microsoft": "https://apps.microsoft.com/detail/9nm6n5x1bwwc"
+    }
+  },
+  {
+    "id": 41,
+    "nome": "Coggle",
+    "categoria": "Mapas Mentais e Murais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ferramenta estruturada baseada na web para mapeamento mental hierárquico e colaboração visual de ideias complexas.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/coggle/coggle-icon-filled-256.png",
+    "tags": ["Mapas Mentais"],
+    "links": {
+      "site": "https://coggle.it/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 42,
+    "nome": "MindMeister",
+    "categoria": "Mapas Mentais e Murais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Aplicativo de mapeamento mental online que permite a múltiplos usuários colaborarem e organizarem planos de projetos em tempo real.",
+    "logo": "https://play-lh.googleusercontent.com/rYz25b_qg2gm3e5A9Z_tFqqDeDr7-uQOe_0oO1KrZ2Eqm4GKmc0TpZe3sTj3ZB8ROgk",
+    "tags": ["Mapas Mentais"],
+    "links": {
+      "site": "https://www.mindmeister.com/pt",
+      "playstore": "https://play.google.com/store/apps/details?id=com.meisterlabs.mindmeister",
+      "appstore": "https://apps.apple.com/br/app/mindmeister-mind-maps/id291224346",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 43,
+    "nome": "MindMup",
+    "categoria": "Mapas Mentais e Murais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Criador de mapas mentais sem fricções, ideal para organizar ideias de escrita acadêmica e integrado diretamente ao Google Drive.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/mindmup/mindmup-icon-filled-256.png",
+    "tags": ["Mapas Mentais"],
+    "links": {
+      "site": "https://www.mindmup.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 44,
+    "nome": "Padlet",
+    "categoria": "Mapas Mentais e Murais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Mural virtual interativo que opera como um quadro de avisos digital no qual estudantes adicionam textos, links e mídias simultaneamente.",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Padlet.svg/3840px-Padlet.svg.png",
+    "tags": ["Compartilhamento de arquivos", "Anotações", "Criação de Conteúdo"],
+    "links": {
+      "site": "https://padlet.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.wallwisher.Padlet",
+      "appstore": "https://apps.apple.com/br/app/padlet/id835509323",
+      "microsoft": "https://apps.microsoft.com/detail/9nblggh4v0f8"
+    }
+  },
+  {
+    "id": 45,
+    "nome": "SimpleMind",
+    "categoria": "Mapas Mentais e Murais",
+    "valor": "Contém partes Pagas",
+    "descricao": "Software potente multiplataforma otimizado para a construção geométrica de mapas mentais flexíveis e análise de ideias.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdkYFmKbv1EUZj2aLPDxNHUD_gF0qc443vw&s",
+    "tags": ["Mapas Mentais"],
+    "links": {
+      "site": "https://simplemind.eu/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.modelmakertools.simplemindfree",
+      "appstore": "https://apps.apple.com/br/app/simplemind-mind-mapping/id305727658",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 46,
+    "nome": "Balabolka",
+    "categoria": "Tecnologias Assistivas",
+    "valor": "Gratuito",
+    "descricao": "Programa de conversão de texto em voz (Text-to-Speech) capaz de ler em voz alta arquivos e livros nos mais diversos formatos digitais.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Xr9VywZgtzuwPtiu-elgUkg_3JETBBwOpQ&s",
+    "tags": ["Leitura em voz alta (Acessibilidade)"],
+    "links": {
+      "site": "http://www.cross-plus-a.com/balabolka.htm",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 47,
+    "nome": "Expressia",
+    "categoria": "Tecnologias Assistivas",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma de Comunicação Alternativa e Ampliada (CAA) voltada a apoiar a cognição e fala de pessoas com necessidades complexas de comunicação.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wxB2k52GlGWzVC3b-XWrvxUn1QzFpcU1sg&s",
+    "tags": ["Leitura em voz alta (Acessibilidade)"],
+    "links": {
+      "site": "https://www.expressia.com.br/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.expressia",
+      "appstore": "https://apps.apple.com/br/app/expressia/id1527632644",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 48,
+    "nome": "NaturalReader",
+    "categoria": "Tecnologias Assistivas",
+    "valor": "Contém partes Pagas",
+    "descricao": "Aplicativo profissional de leitura em áudio alimentado por IA, ideal para pessoas com dislexia ou dificuldades de leitura visual.",
+    "logo": "https://yt3.googleusercontent.com/8MnAwznqkOtWvQq9Vi3qXLOaAg1IQfHGX3C4gKDDs0oPjVmCbT69ERDqP9Iq3_-qHED87Ct1vQ=s900-c-k-c0x00ffffff-no-rj",
+    "tags": ["Leitura em voz alta (Acessibilidade)"],
+    "links": {
+      "site": "https://www.naturalreaders.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.naturalsoft.naturalreader",
+      "appstore": "https://apps.apple.com/br/app/naturalreader-ai-text-to-speech/id1463710776",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 49,
+    "nome": "NVAcesso",
+    "categoria": "Tecnologias Assistivas",
+    "valor": "Gratuito",
+    "descricao": "Portal brasileiro do leitor de telas NVDA, leitor gratuito de código aberto que possibilita a pessoas cegas navegar no Windows.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLCxm95609WyZdqwSNhaMhGv5SMufSNEJSDQ&s",
+    "tags": ["Leitura em voz alta (Acessibilidade)"],
+    "links": {
+      "site": "https://www.nvaccess.org/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 50,
+    "nome": "Seeing AI",
+    "categoria": "Tecnologias Assistivas",
+    "valor": "Gratuito",
+    "descricao": "Aplicativo de IA da Microsoft projetado para a comunidade cega que narra o world ao redor reconhecendo textos, pessoas e objetos.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWFbLuUsYLlnFUzlM0ycTPjr0QDAvP_aOgdg&s",
+    "tags": ["Leitura em voz alta (Acessibilidade)"],
+    "links": {
+      "site": "https://www.microsoft.com/en-us/ai/seeing-ai",
+      "playstore": "https://play.google.com/store/apps/details?id=com.microsoft.seeingai",
+      "appstore": "https://apps.apple.com/br/app/seeing-ai/id999065870",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 51,
+    "nome": "Coquinhos",
+    "categoria": "Matemática e Raciocínio Lógico",
+    "valor": "Gratuito",
+    "descricao": "Plataforma repleta de mini-jogos educativos online de matemática, lógica e agilidade mental para o público infantil.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPQNuzFf7iAW2v151WzuUgSPmjda-3ZBoAfQ&s",
+    "tags": ["Exercícios", "Gamificação"],
+    "links": {
+      "site": "https://www.coquinhos.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 52,
+    "nome": "Desmos",
+    "categoria": "Matemática e Raciocínio Lógico",
+    "valor": "Gratuito",
+    "descricao": "Calculadora gráfica digital avançada integrada a simulações visuais para exploração matemática conceitual profunda.",
+    "logo": "https://play-lh.googleusercontent.com/AcmdHoyslp6AnrSMvDMg1o3tmhIuy0wbd8mN-usvDzhO4hiTHMLIavweYOPKmlpglrY",
+    "tags": ["Laboratório virtual", "Exercícios"],
+    "links": {
+      "site": "https://www.desmos.com/?lang=pt",
+      "playstore": "https://play.google.com/store/apps/details?id=com.desmos.calculator",
+      "appstore": "https://apps.apple.com/br/app/desmos-graphing-calculator/id614457521",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 53,
+    "nome": "GeoGebra",
+    "categoria": "Matemática e Raciocínio Lógico",
+    "valor": "Gratuito",
+    "descricao": "Ferramenta de matemática dinâmica que une geometria, álgebra e planilhas de forma interativa.",
+    "logo": "https://www.geogebra.org/resource/kkhvrx3m/1nxh0E7gwHIbXc2C/material-kkhvrx3m-thumb.png",
+    "tags": ["Laboratório virtual", "Exercícios"],
+    "links": {
+      "site": "https://www.geogebra.org",
+      "playstore": "https://play.google.com/store/apps/details?id=org.geogebra.android",
+      "appstore": "https://apps.apple.com/br/app/geogebra-calculadora-gráfica/id1146597466",
+      "microsoft": "https://apps.microsoft.com/detail/9nblggh4qn84"
+    }
+  },
+  {
+    "id": 54,
+    "nome": "Khan Academy",
+    "categoria": "Matemática e Raciocínio Lógico",
+    "valor": "Gratuito",
+    "descricao": "Organização sem fins lucrativos que provê cursos práticos, exercícios estruturados e trilhas personalizadas de matemática passo a passo.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs4DToROKURbsSHZtCoQf6QyK6QXW8fSox7g&s",
+    "tags": ["Aula", "Exercícios", "Controle de desempenho"],
+    "links": {
+      "site": "https://pt.khanacademy.org/",
+      "playstore": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
+      "appstore": "https://apps.apple.com/br/app/khan-academy/id469863705",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 55,
+    "nome": "Photomath",
+    "categoria": "Matemática e Raciocínio Lógico",
+    "valor": "Contém partes Pagas",
+    "descricao": "Aplicativo de digitalização por câmera que resolve equações matemáticas passo a passo e exibe guias detalhados animados.",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/PhotoMath_Logo.png/250px-PhotoMath_Logo.png",
+    "tags": ["Exercícios", "Aula"],
+    "links": {
+      "site": "https://photomath.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.microblink.photomath",
+      "appstore": "https://apps.apple.com/br/app/photomath/id919087585",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 56,
+    "nome": "Duolingo",
+    "categoria": "Linguagens",
+    "valor": "Contém partes Pagas",
+    "descricao": "Plataforma mais famosa do mundo de gamificação linguística para aprender novos idiomas de forma divertida diária.",
+    "logo": "https://d35aaqx5ub95lt.cloudfront.net/images/f2a2e608c854822ad2563a09595e7827.png",
+    "tags": ["Exercícios", "Gamificação", "Controle de desempenho"],
+    "links": {
+      "site": "https://pt.duolingo.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.duolingo",
+      "appstore": "https://apps.apple.com/br/app/duolingo-idiomas-e-mais/id570060128",
+      "microsoft": "https://apps.microsoft.com/detail/9wzdncrdv8qq"
+    }
+  },
+  {
+    "id": 57,
+    "nome": "Handtalk",
+    "categoria": "Linguagens",
+    "valor": "Gratuito",
+    "descricao": "Plataforma premiada que traduz automaticamente textos e áudios em português para a Língua Brasileira de Sinais (Libras) com avatares 3D.",
+    "logo": "https://play-lh.googleusercontent.com/LUjABXiHjToHczCg0essY3tyn8ThOxqCKZU2XNhCiwAhiBtlHK9Vtt33cu8C6vFgfQ",
+    "tags": ["Libras (Acessibilidade)"],
+    "links": {
+      "site": "https://www.handtalk.me/br/",
+      "playstore": "https://play.google.com/store/apps/details?id=me.handtalk",
+      "appstore": "https://apps.apple.com/br/app/hand-talk-tradutor-de-libras/id701250221",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 58,
+    "nome": "LanguageTool",
+    "categoria": "Linguagens",
+    "valor": "Contém partes Pagas",
+    "descricao": "Assistente de escrita inteligente de código aberto que analisa e corrige estilo, gramática e pontuação em dezenas de línguas.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/languagetool/languagetool-icon-filled-256.png",
+    "tags": ["Criação de Conteúdo"],
+    "links": {
+      "site": "https://languagetool.org/pt",
+      "playstore": "...",
+      "appstore": "https://apps.apple.com/br/app/languagetool-corretor/id1534275062",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 59,
+    "nome": "Storyboard That",
+    "categoria": "Linguagens",
+    "valor": "Contém partes Pagas",
+    "descricao": "Criador de histórias em quadrinhos online perfeito para incentivar a interpretação de texto, escrita criativa e roteirização em sala.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXJIaJkeb0sw42UK3V_FWZX2A6nWswLUSdGw&s",
+    "tags": ["Criação de Conteúdo", "Exercícios"],
+    "links": {
+      "site": "https://www.storyboardthat.com/pt",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 60,
+    "nome": "Vocaroo",
+    "categoria": "Linguagens",
+    "valor": "Gratuito",
+    "descricao": "Serviço online simples e direto para gravação de mensagens de voz rápidas e geração imediata de links de compartilhamento de áudio.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/vocaroo/vocaroo-icon-filled-256.png",
+    "tags": ["Criação de Conteúdo"],
+    "links": {
+      "site": "https://vocaroo.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 61,
+    "nome": "PhET Simulações",
+    "categoria": "Ciências da Natureza e Tecnologia",
+    "valor": "Gratuito",
+    "descricao": "Simulações interativas em Física, Química e Biologia criadas pela Universidade do Colorado em Boulder para o método de laboratórios virtuais.",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiVCLUfL9RQeXQTycCrnVs6sr9QZSFRWb9aikSuizG5MGQbaVajHqUb4LuwUmoAECoWwkBwW-R1lruKteSfbjhdXr7rlRvFaut721FzdkkB64p6FTGjnd1uMeadI4qu-kPX67eKPXoSn4u/s1600/phet-logo-trademarked.png",
+    "tags": ["Laboratório virtual", "Exercícios"],
+    "links": {
+      "site": "https://phet.colorado.edu/pt_BR/",
+      "playstore": "https://play.google.com/store/apps/details?id=edu.colorado.phet.android_app",
+      "appstore": "https://apps.apple.com/br/app/phet-simulations/id1534125556",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 62,
+    "nome": "Portal SESI",
+    "categoria": "Ciências da Natureza e Tecnologia",
+    "valor": "Gratuito",
+    "descricao": "Plataforma de conteúdos integrados contendo materiais didáticos sobre robótica, inovação e ciências para a formação técnica.",
+    "logo": "https://yt3.googleusercontent.com/d8Aq3IRHh9nPz0huCoZUl-8vNOdvgCyUJEJDRE1gtlWVnbl7OpG79v22I3TioVmXp56lFdJsNQ=s160-c-k-c0x00ffffff-no-rj",
+    "tags": ["Aula", "Exercícios"],
+    "links": {
+      "site": "https://www.portaldaindustria.com.br/sesi/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 63,
+    "nome": "Scratch",
+    "categoria": "Ciências da Natureza e Tecnologia",
+    "valor": "Gratuito",
+    "descricao": "Linguagem de programação por blocos visuais desenvolvida pelo MIT que possibilita criar animações, histórias e jogos sem código escrito duro.",
+    "logo": "https://pbs.twimg.com/profile_images/1080557016463147008/sPN7F0Dd_400x400.jpg",
+    "tags": ["Criação de Conteúdo", "Gamificação", "Exercícios"],
+    "links": {
+      "site": "https://scratch.mit.edu/",
+      "playstore": "https://play.google.com/store/apps/details?id=org.scratch",
+      "appstore": "https://apps.apple.com/br/app/scratch-jr/id895485086",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 64,
+    "nome": "Stellarium",
+    "categoria": "Ciências da Natureza e Tecnologia",
+    "valor": "Gratuito",
+    "descricao": "Planetário de código aberto interativo tridimensional que mostra um céu realista em tempo real e permite o estudo detalhado de estrelas e planetas.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfbQN3ln5FuPTume4iWCQannG68FbGnIRLqA&s",
+    "tags": ["Laboratório virtual", "Aula"],
+    "links": {
+      "site": "https://stellarium.org/pt/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.noctuasoftware.stellarium_free",
+      "appstore": "https://apps.apple.com/br/app/stellarium-mapa-das-estrelas/id1458716848",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 65,
+    "nome": "Tinkercad",
+    "categoria": "Ciências da Natureza e Tecnologia",
+    "valor": "Gratuito",
+    "descricao": "Aplicativo web gratuito da Autodesk voltado ao aprendizado intuitivo de modelagem 3D, eletrônica com Arduino e blocos de código.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5MKgv-ftlercat7rw0a4F-1EyYC13Xj40xA&s",
+    "tags": ["Laboratório virtual", "Criação de Conteúdo", "Exercícios"],
+    "links": {
+      "site": "https://www.tinkercad.com/",
+      "playstore": "...",
+      "appstore": "https://apps.apple.com/br/app/tinkercad/id1617511009",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 66,
+    "nome": "Google Arts & Culture",
+    "categoria": "Ciências Humanas, Artes e Cultura",
+    "valor": "Gratuito",
+    "descricao": "Plataforma do Google que viabiliza visitar museus parceiros mundialmente, analisar quadros em alta resolução e navegar na história geral.",
+    "logo": "https://www.gstatic.com/culturalinstitute/stella/android-chrome-192x192-v1.png",
+    "tags": ["Aula"],
+    "links": {
+      "site": "https://artsandculture.google.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.google.android.apps.cultural",
+      "appstore": "https://apps.apple.com/br/app/google-arts-culture/id1050970557",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 67,
+    "nome": "Kialo",
+    "categoria": "Ciências Humanas, Artes e Cultura",
+    "valor": "Gratuito",
+    "descricao": "Plataforma focada na facilitação de debates críticos estruturados de teses e argumentos lógicos em tópicos históricos e sociais.",
+    "logo": "https://cdn-1.webcatalog.io/catalog/kialo/kialo-icon-filled-256.png",
+    "tags": ["Exercícios"],
+    "links": {
+      "site": "https://www.kialo-edu.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 68,
+    "nome": "MovieReading",
+    "categoria": "Ciências Humanas, Artes e Cultura",
+    "valor": "Gratuito",
+    "descricao": "Aplicativo pioneiro em acessibilidade cinematográfica que provê audiodescrição e legendas sincronizadas para inclusão na cultura.",
+    "logo": "https://play-lh.googleusercontent.com/LPyNA8_52AtS1D3sZk52zY68cbRZ7mPW-Mn6OWuBWdxNFUk966VlTZukuT_99VVsTT4",
+    "tags": ["Legendas (Acessibilidade)"],
+    "links": {
+      "site": "https://www.moviereading.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.vbg.moviereading",
+      "appstore": "https://apps.apple.com/br/app/moviereading/id475253683",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 69,
+    "nome": "Toda Matéria",
+    "categoria": "Ciências Humanas, Artes e Cultura",
+    "valor": "Gratuito",
+    "descricao": "Enciclopédia digital escolar contendo artigos revisados por professores cobrindo o currículo oficial de história, geografia, filosofia e artes.",
+    "logo": "https://yt3.googleusercontent.com/HzNmGq7dz8hluGyGAmMijcUKc_sp-9cynIvm9U41wDVqDmfREuHWjyuphcyajKWkrTfMTvZBgg=s900-c-k-c0x00ffffff-no-rj",
+    "tags": ["Aula", "Resumos"],
+    "links": {
+      "site": "https://www.todamateria.com.br/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 70,
+    "nome": "Youtube Edu",
+    "categoria": "Ciências Humanas, Artes e Cultura",
+    "valor": "Gratuito",
+    "descricao": "Hub do YouTube criado em colaboração com curadores educativos de canais para agrupar videoaulas de qualidade e seguras para a escola.",
+    "logo": "https://www.unifebe.edu.br/site/wp-content/uploads/dscsd.png",
+    "tags": ["Videoaulas", "Aula"],
+    "links": {
+      "site": "https://www.youtube.com/edu",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 71,
+    "nome": "ABC do Bita",
+    "categoria": "Educação Infantil e Alfabetização",
+    "valor": "Contém partes Pagas",
+    "descricao": "Jogo interativo musical com os famosos personagens do Mundo Bita focado na introdução do alfabeto e letramento infantil de forma lúdica.",
+    "logo": "https://roteirobaby.com.br/wp-content/uploads/2012/07/abc-bita.jpg",
+    "tags": ["Exercícios", "Gamificação"],
+    "links": {
+      "site": "https://www.mundobita.com.br/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.mrplot.abcdobita",
+      "appstore": "https://apps.apple.com/br/app/abc-do-bita/id635391515",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 72,
+    "nome": "Duolingo ABC",
+    "categoria": "Educação Infantil e Alfabetização",
+    "valor": "Gratuito",
+    "descricao": "Aplicativo gratuito projetado para ajudar crianças de 3 a 8 anos a aprender a ler e escrever com jogos de fonética e contação de histórias.",
+    "logo": "https://m.media-amazon.com/images/I/41X7NMvJ2uL.png",
+    "tags": ["Exercícios", "Gamificação"],
+    "links": {
+      "site": "https://www.duolingo.com/abc",
+      "playstore": "https://play.google.com/store/apps/details?id=com.duolingo.abc",
+      "appstore": "https://apps.apple.com/br/app/duolingo-abc-learn-to-read/id1440502568",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 73,
+    "nome": "GraphoGame",
+    "categoria": "Educação Infantil e Alfabetização",
+    "valor": "Gratuito",
+    "descricao": "Ferramenta de alfabetização baseada em evidências científicas, apoiada pelo MEC, para fixar os sons das letras de forma lúdica.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW_u9XGOK9yh0GNMsmK0eeHHsO49zwPTDMfg&s",
+    "tags": ["Exercícios", "Gamificação"],
+    "links": {
+      "site": "https://www.graphogame.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=fi.com.graphogame.brazil",
+      "appstore": "https://apps.apple.com/br/app/graphogame-brasil/id1531735952",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 74,
+    "nome": "Khan Academy Kids",
+    "categoria": "Educação Infantil e Alfabetização",
+    "valor": "Gratuito",
+    "descricao": "Programa educacional robusto e focado na primeira infância com milhares de livros, atividades matemáticas e desenvolvimento socioemocional.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUL2cf3RKIFbBErA92RpfGfB19mdmVLMPtWQ&s",
+    "tags": ["Aula", "Exercícios", "Gamificação"],
+    "links": {
+      "site": "https://learn.khanacademy.org/khan-academy-kids/",
+      "playstore": "https://play.google.com/store/apps/details?id=org.khanacademy.kids.android",
+      "appstore": "https://apps.apple.com/br/app/khan-academy-kids/id1378467120",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 75,
+    "nome": "PlayKids",
+    "categoria": "Educação Infantil e Alfabetização",
+    "valor": "Contém partes Pagas",
+    "descricao": "Ambiente digital seguro para crianças contendo desenhos e jogos educativos projetados por especialistas em pedagogia.",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/5/54/PlayKids_logo_.png/revision/latest?cb=20210303134057",
+    "tags": ["Videoaulas", "Gamificação", "Exercícios"],
+    "links": {
+      "site": "https://playkids.com/",
+      "playstore": "https://play.google.com/store/apps/details?id=com.movile.playkids",
+      "appstore": "https://apps.apple.com/br/app/playkids-desenhos-e-jogos/id613398383",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 76,
+    "nome": "Google Scholar",
+    "categoria": "Pesquisa Acadêmica",
+    "valor": "Gratuito",
+    "descricao": "Mecanismo de busca do Google amplamente focado na pesquisa e indexação de literatura acadêmica, artigos científicos e dissertações.",
+    "logo": "https://images.icon-icons.com/2108/PNG/512/google_scholar_icon_130918.png",
+    "tags": ["Resumos"],
+    "links": {
+      "site": "https://scholar.google.com.br/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 77,
+    "nome": "Mendeley",
+    "categoria": "Pesquisa Acadêmica",
+    "valor": "Gratuito",
+    "descricao": "Gerenciador de referências bibliográficas gratuito da Elsevier utilizado para organizar PDFs e gerar citações automáticas em normas como a ABNT.",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerqC9pHcglBkHUATUbFZatvc8A8dBUjb-Qw&s",
+    "tags": ["Anotações", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://www.mendeley.com/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 78,
+    "nome": "ResearchGate",
+    "categoria": "Pesquisa Acadêmica",
+    "valor": "Gratuito",
+    "descricao": "Rede social acadêmica profissional criada para cientistas e pesquisadores compartilharem papers, fazerem perguntas e colaborarem globalmente.",
+    "logo": "https://i.sstatic.net/TxT1R.png",
+    "tags": ["Compartilhamento de arquivos", "Correção entre pares"],
+    "links": {
+      "site": "https://www.researchgate.net/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 79,
+    "nome": "SciELO",
+    "categoria": "Pesquisa Acadêmica",
+    "valor": "Gratuito",
+    "descricao": "Biblioteca digital de periódicos científicos brasileiros e internacionais em livre acesso para incentivar a divulgação aberta da ciência.",
+    "logo": "https://cienciasdosalimentos.wordpress.com/wp-content/uploads/2012/12/logo-scielo.png",
+    "tags": ["Resumos", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://www.scielo.org/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  },
+  {
+    "id": 80,
+    "nome": "Zotero",
+    "categoria": "Pesquisa Acadêmica",
+    "valor": "Gratuito",
+    "descricao": "Ferramenta de código aberto livre e essencial para coletar, organizar, citar e compartilhar fontes de pesquisas e dados de arquivos.",
+    "logo": "https://images.icon-icons.com/1381/PNG/512/zotero_94401.png",
+    "tags": ["Anotações", "Compartilhamento de arquivos"],
+    "links": {
+      "site": "https://www.zotero.org/",
+      "playstore": "...",
+      "appstore": "...",
+      "microsoft": "..."
+    }
+  }
+]
