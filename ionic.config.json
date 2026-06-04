@@ -1,0 +1,7 @@
+{
+  "name": "catalogo-professores",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
